@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@+id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.xiaoyaozhu.chpoetry.ui.home.HomeFragment"
+        android:label="@string/menu_home"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_poemDetailFragment"
+            app:destination="@id/nav_poemDetail"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_library"
+        android:name="com.xiaoyaozhu.chpoetry.ui.library.LibraryFragment"
+        android:label="@string/menu_library"
+        tools:layout="@layout/fragment_library">
+        <action
+            android:id="@+id/action_libraryFragment_to_poemDetailFragment"
+            app:destination="@id/nav_poemDetail"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_poet_library"
+        android:name="com.xiaoyaozhu.chpoetry.ui.poet.PoetFragment"
+        android:label="@string/menu_poet_library"
+        tools:layout="@layout/fragment_poet">
+        <action
+            android:id="@+id/action_poetFragment_to_poetDetailFragment"
+            app:destination="@id/nav_poet_detail"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_favorite"
+        android:name="com.xiaoyaozhu.chpoetry.ui.favorite.FavoriteFragment"
+        android:label="@string/menu_favorite"
+        tools:layout="@layout/fragment_favorite">
+        <action
+            android:id="@+id/action_favoriteFragment_to_poemDetailFragment"
+            app:destination="@id/nav_poemDetail"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_poemDetail"
+        android:name="com.xiaoyaozhu.chpoetry.ui.poemdetail.PoemDetailFragment"
+        android:label="@string/menu_poem_detail"
+        tools:layout="@layout/fragment_poemdetail">
+        <action
+            android:id="@+id/action_poemDetailFragment_to_poemEditorFragment"
+            app:destination="@id/nav_poem_editor"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_poet_detail"
+        android:name="com.xiaoyaozhu.chpoetry.ui.poet.PoetDetailFragment"
+        android:label="诗人详情"
+        tools:layout="@layout/fragment_poet_detail">
+        <action
+            android:id="@+id/action_poetDetailFragment_to_poemDetailFragment"
+            app:destination="@id/nav_poemDetail"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_categories"
+        android:name="com.xiaoyaozhu.chpoetry.ui.categories.CategoriesFragment"
+        android:label="@string/menu_categories_manage"
+        tools:layout="@layout/fragment_categories">
+        <action
+            android:id="@+id/action_categoriesFragment_to_categoryDetailFragment"
+            app:destination="@+id/nav_category_detail"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_category_detail"
+        android:name="com.xiaoyaozhu.chpoetry.ui.categories.CategoryDetailFragment"
+        android:label="标签详情">
+        <action
+            android:id="@+id/action_categoryDetailFragment_to_poemDetailFragment"
+            app:destination="@+id/nav_poemDetail"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right" />
+    </fragment>
+
+    <action
+        android:id="@+id/navigate_to_optionsFragment"
+        app:destination="@+id/nav_options"
+        app:enterAnim="@anim/slide_in_right"
+        app:exitAnim="@anim/slide_out_left"
+        app:popEnterAnim="@anim/slide_in_left"
+        app:popExitAnim="@anim/slide_out_right"/>
+
+    <fragment
+        android:id="@+id/nav_options"
+        android:name="com.xiaoyaozhu.chpoetry.ui.options.OptionsFragment"
+        android:label="设置" >
+        <action
+            android:id="@+id/action_to_ui_settings"
+            app:destination="@id/nav_ui_options"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+        <action
+            android:id="@+id/action_to_exp_settings"
+            app:destination="@id/nav_exp_options"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+        <action
+            android:id="@+id/action_to_tts_settings"
+            app:destination="@id/nav_tts_options"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+        <action
+            android:id="@+id/action_to_about_app"
+            app:destination="@id/nav_about_app"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_ui_options"
+        android:name="com.xiaoyaozhu.chpoetry.ui.options.UISettingsFragment"
+        android:label="界面设置" />
+
+    <fragment
+        android:id="@+id/nav_tts_options"
+        android:name="com.xiaoyaozhu.chpoetry.ui.options.TTSSettingsFragment"
+        android:label="朗读设置" />
+
+    <fragment
+        android:id="@+id/nav_exp_options"
+        android:name="com.xiaoyaozhu.chpoetry.ui.options.ExpSettingsFragment"
+        android:label="实验性功能设置" >
+        <action
+            android:id="@+id/action_to_petal_animation_settings"
+            app:destination="@id/nav_petal_animation_settings"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_petal_animation_settings"
+        android:name="com.xiaoyaozhu.chpoetry.ui.options.PetalAnimationSettingsFragment"
+        android:label="花瓣动画设置" />
+
+    <fragment
+        android:id="@+id/nav_about_app"
+        android:name="com.xiaoyaozhu.chpoetry.ui.options.AboutAppFragment"
+        android:label="关于诗词App"
+        tools:layout="@layout/fragment_about_app" />
+
+    <fragment
+        android:id="@+id/nav_poem_editor"
+        android:name="com.xiaoyaozhu.chpoetry.ui.poemedit.PoemEditorFragment"
+        android:label="@string/title_poem_editor"
+        tools:layout="@layout/fragment_poem_editor">
+
+        <action
+            android:id="@+id/action_poemEditor_to_poemDetailFragment"
+            app:destination="@id/nav_poemDetail"
+            app:popUpTo="@id/nav_poemDetail"
+            app:popUpToInclusive="false"
+            app:launchSingleTop="true"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_poem_add"
+        android:name="com.xiaoyaozhu.chpoetry.ui.poemadd.PoemAddFragment"
+        android:label="@string/menu_poem_add"
+        tools:layout="@layout/fragment_poem_add" >
+
+        <argument
+            android:name="poemId"
+            app:argType="integer"
+            android:defaultValue="-1" /> <!-- -1表示新建 -->
+
+        <action
+            android:id="@+id/action_poemAdd_to_poemDetailFragment"
+            app:destination="@id/nav_poemDetail"
+            app:popUpTo="@id/nav_poemDetail"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_traditional"
+        android:name="com.xiaoyaozhu.chpoetry.ui.traditional.TraditionalKnowledgeFragment"
+        android:label="@string/traditional_culture"
+        tools:layout="@layout/fragment_traditional_knowledge" />
+
+    <fragment
+        android:id="@+id/nav_creative_text"
+        android:name="com.xiaoyaozhu.chpoetry.ui.creativetext.CreativeTextPosterFragment"
+        android:label="@string/creative_text"
+        tools:layout="@layout/fragment_creative_text_poster" >
+        <action
+            android:id="@+id/action_creativeTextFragment_to_textStorageFragment"
+            app:destination="@id/nav_text_storage"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_text_storage"
+        android:name="com.xiaoyaozhu.chpoetry.ui.storage.TextStorageFragment"
+        android:label="我的文本"
+        tools:layout="@layout/fragment_text_storage" >
+        <action
+            android:id="@+id/action_textStorageFragment_to_creativeTextFragment"
+            app:destination="@id/nav_creative_text"
+            app:popUpTo="@id/nav_creative_text"
+            app:popUpToInclusive="false"/>
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_poem_quiz"
+        android:name="com.xiaoyaozhu.chpoetry.ui.poemquiz.PoemQuizFragment"
+        android:label="@string/menu_poem_quiz"
+        tools:layout="@layout/fragment_poem_quiz">
+
+        <action
+            android:id="@+id/action_poemQuiz_to_home"
+            app:destination="@id/nav_home"
+            app:popUpTo="@id/nav_home"
+            app:popUpToInclusive="false"/>
+
+        <action
+            android:id="@+id/action_poemQuizFragment_to_poemDetailFragment"
+            app:destination="@id/nav_poemDetail"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+        
+        <action
+            android:id="@+id/action_poemQuizFragment_to_quizRankingFragment"
+            app:destination="@id/nav_quiz_ranking"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/slide_out_left"
+            app:popEnterAnim="@anim/slide_in_left"
+            app:popExitAnim="@anim/slide_out_right"/>
+    </fragment>
+    
+    <fragment
+        android:id="@+id/nav_quiz_ranking"
+        android:name="com.xiaoyaozhu.chpoetry.ui.poemquiz.QuizRankingFragment"
+        android:label="诗词猜谜排行榜"
+        tools:layout="@layout/fragment_quiz_ranking" />
+
+</navigation>

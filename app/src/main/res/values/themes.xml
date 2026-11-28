@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.CHPoetry" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/poem_back5</item>
+        <item name="colorPrimaryVariant">@color/poem_back3</item>
+        <item name="colorOnPrimary">@color/poem_back6</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/poem_back6</item>
+        <item name="colorSecondaryVariant">@color/poem_back</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- Customize your theme here. -->
+        <item name="android:fontFamily">@font/xialuwenkai</item>
+    </style>
+
+    <style name="Theme.CHPoetry.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.CHPoetry.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.CHPoetry.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+</resources>

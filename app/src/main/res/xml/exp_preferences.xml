@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory
+        app:title="动画设置"
+        app:layout="@layout/preference_category_compact">
+        <SwitchPreferenceCompat
+            app:key="is_enable_leaf_fall"
+            app:title="首页落叶动画"
+            app:summary="是否开启首页落叶动画"
+            app:defaultValue="false"
+            app:layout="@layout/preference_item"/>
+
+        <SwitchPreferenceCompat
+            app:key="enable_poem_switch_animation"
+            app:title="诗词切换动画"
+            app:summary="开启/关闭首页诗词切换时的动画效果"
+            app:defaultValue="true"
+            app:layout="@layout/preference_item"/>
+
+        <SwitchPreferenceCompat
+            app:key="enable_leaf_click_animation"
+            app:title="诗词落叶动画"
+            app:summary="开启/关闭诗词切换时的落叶动画播放效果"
+            app:defaultValue="true"
+            app:layout="@layout/preference_item"/>
+
+        <ListPreference
+            app:key="poem_switch_animation_style"
+            app:title="诗词切换动画样式"
+            app:summary="选择诗词切换时的动画效果类型"
+            app:entries="@array/poem_animation_styles"
+            app:entryValues="@array/poem_animation_style_values"
+            app:defaultValue="fade_scale"
+            app:layout="@layout/preference_item"
+            app:dependency="enable_poem_switch_animation"/>
+
+        <com.xiaoyaozhu.chpoetry.ui.options.SeekBarPreference
+            app:key="poem_switch_duration"
+            app:title="切换动画时长"
+            app:summary="设置诗词切换动画的持续时间(毫秒)"
+            app:seekBarMinValue="100"
+            app:seekBarMaxValue="1000"
+            app:seekBarCurrentValue="500"
+            app:seekBarUnit="ms"
+            app:layout="@layout/preference_item"
+            app:dependency="enable_poem_switch_animation"/>
+        
+        <Preference
+            app:key="petal_animation_settings"
+            app:title="自定义花瓣动画"
+            app:summary="自定义花瓣大小、颜色、飘落方向等参数"
+            app:layout="@layout/preference_item"/>
+    </PreferenceCategory>
+</PreferenceScreen>

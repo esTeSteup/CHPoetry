@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="poem_back">#FAEDC5</color>
+    <color name="poem_back1">#F0EFE2</color>
+    <color name="poem_back2">#d5d3bd</color>
+    <color name="poem_back3">#edeadb</color>
+    <color name="poem_back4">#636549</color>
+    <color name="poem_back5">#dfd4c5</color>
+    <color name="poem_back6">#abb38c</color>
+    <color name="gold">#FFD700</color>
+    <color name="dynasty_bg_color">#D9DCB8</color> <!-- 示例颜色 -->
+    <color name="dark_gray">#757575</color>
+    <color name="red">#F44336</color>
+    <color name="orange">#FF9800</color>
+    <color name="green">#4CAF50</color>
+    <!-- 朝代标签颜色 -->
+    <color name="dynasty_tang">#D9DCB8</color> <!-- 唐浅绿 -->
+    <color name="dynasty_song">#3949AB</color> <!-- 宋蓝 -->
+    <color name="dynasty_han">#7CB342</color> <!-- 汉绿 -->
+    <color name="dynasty_ming">#8E24AA</color> <!-- 明紫 -->
+    <color name="dynasty_qing">#FB8C00</color> <!-- 清橙 -->
+    <color name="dynasty_yuan">#7AB1F6</color> <!-- 元青 -->
+    <color name="dynasty_wudaishiguo">#9263F8</color> <!-- 五代十国 -->
+
+    <!-- 其他颜色 -->
+    <color name="gray_dark">#757575</color>
+    <color name="text_primary">#212529</color>
+    <color name="divider_gray">#E9ECEF</color>
+
+    <color name="chinese_red">#D81E06</color>
+    <color name="dark_red">#A61B29</color>
+    <color name="ink_black">#333333</color>
+
+    <color name="indigo_blue">#3F51B5</color>
+    <color name="dark_indigo">#303F9F</color>
+    <color name="ochre">#E91E63</color>
+    <color name="dark_ochre">#C2185B</color>
+
+    <color name="bamboo_green">#4CAF50</color>
+    <color name="dark_green">#388E3C</color>
+    <color name="lotus_pink">#E91E63</color>
+    <color name="dark_pink">#C2185B</color>
+    
+    <!-- NavigationView颜色 -->
+    <color name="navigation_item_color">@color/black</color>
+    <color name="navigation_item_color_selected">@color/poem_back6</color>
+    
+    <!-- 自定义花瓣绘制相关颜色 -->
+    <color name="text_secondary">#757575</color>
+    <color name="accent_color">#FF6200EE</color>
+    <color name="background_color">#FFFFFF</color>
+</resources>

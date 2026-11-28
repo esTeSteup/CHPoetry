@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dynasties">
+        <item>夏</item>
+        <item>商</item>
+        <item>周</item>
+        <item>秦</item>
+        <item>汉</item>
+        <item>魏</item>
+        <item>晋</item>
+        <item>南北朝</item>
+        <item>隋</item>
+        <item>唐</item>
+        <item>唐</item>
+        <item>宋</item>
+        <item>元</item>
+        <item>明</item>
+        <item>清</item>
+        <item>现代</item>
+        <item>未知</item>
+    </string-array>
+    
+    <!-- 花瓣飘落方向选项 -->
+    <string-array name="petal_direction_entries">
+        <item>从右上到左下</item>
+        <item>从左上到右下</item>
+        <item>从上方垂直下落</item>
+        <item>从左侧横向飘动</item>
+        <item>从右侧横向飘动</item>
+        <item>随机方向</item>
+    </string-array>
+    
+    <string-array name="petal_direction_values">
+        <item>top_right_to_bottom_left</item>
+        <item>top_left_to_bottom_right</item>
+        <item>top_to_bottom</item>
+        <item>left_to_right</item>
+        <item>right_to_left</item>
+        <item>random</item>
+    </string-array>
+    
+    <!-- 花瓣形状选项 -->
+    <string-array name="petal_shape_entries">
+        <item>心形（桃花）</item>
+        <item>圆形（樱花）</item>
+        <item>椭圆形（梨花）</item>
+        <item>星形（梅花）</item>
+        <item>水滴形（杏花）</item>
+        <item>自定义花瓣</item>
+    </string-array>
+    
+    <string-array name="petal_shape_values">
+        <item>heart</item>
+        <item>circle</item>
+        <item>oval</item>
+        <item>star</item>
+        <item>drop</item>
+        <item>custom</item>
+    </string-array>
+    
+</resources>

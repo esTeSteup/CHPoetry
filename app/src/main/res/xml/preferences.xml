@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <Preference
+        app:key="ui_settings"
+        app:title="界面设置"
+        app:summary="自定义应用界面外观和行为"
+        app:layout="@layout/preference_item"/>
+
+    <Preference
+        app:key="tts_settings"
+        app:title="朗读设置"
+        app:summary="配置文本转语音功能"
+        app:layout="@layout/preference_item"/>
+
+
+    <Preference
+        app:key="exp_settings"
+        app:title="实验性功能设置"
+        app:summary="尝试一些实验性功能"
+        app:layout="@layout/preference_item"/>
+
+    <Preference
+        app:key="reset_all_settings"
+        app:title="恢复默认设置"
+        app:summary="重置全部设置"
+        app:layout="@layout/preference_item"/>
+
+    <Preference
+        app:key="about_app"
+        app:title="关于诗词App"
+        app:summary="可以看看"
+        app:layout="@layout/preference_item"/>
+
+</PreferenceScreen>

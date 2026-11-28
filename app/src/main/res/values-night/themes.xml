@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.CHPoetry" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Primary brand color - 黛青 -->
+        <item name="colorPrimary">@color/indigo_blue</item>
+        <item name="colorPrimaryVariant">@color/dark_indigo</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color - 墨黑 -->
+        <item name="colorSecondary">@color/indigo_blue</item>
+        <item name="colorSecondaryVariant">@color/dark_indigo</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+
+        <!-- Customize your theme here. -->
+        <item name="android:fontFamily">@font/xialuwenkai</item>
+    </style>
+</resources>

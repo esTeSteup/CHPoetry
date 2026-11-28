@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- 调整偏好设置整体边距 -->
+        <item name="preferenceTheme">@style/CustomPreferenceStyle</item>
+    </style>
+
+    <style name="CustomPreferenceStyle" parent="@style/Preference.Category.Material">
+        <!-- 控制左右边距 -->
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+        <!-- 调整标题和摘要的边距 -->
+        <item name="android:layout_marginStart">0dp</item>
+        <item name="android:layout_marginEnd">0dp</item>
+    </style>
+
+    <style name="CustomProgressBar" parent="Widget.AppCompat.ProgressBar">
+        <item name="android:indeterminateTint">@color/white</item>
+    </style>
+
+    <style name="ThemeOverlay.App.MaterialAlertDialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="colorPrimary">@color/poem_back6</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <style name="DialogAnimation">
+        <item name="android:windowEnterAnimation">@android:anim/fade_in</item>
+        <item name="android:windowExitAnimation">@android:anim/fade_out</item>
+    </style>
+
+    <!-- 更新TextInputLayout样式 -->
+    <style name="CustomTextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/poem_back6</item>
+        <item name="hintTextColor">@color/dark_gray</item>
+        <item name="android:textColorHint">@color/dark_gray</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxBackgroundColor">@color/white</item> <!-- 设置白色背景 -->
+        <item name="boxBackgroundMode">outline</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+
+    <!-- 更新TextInputEditText样式 -->
+    <style name="CustomTextInputEditText" parent="Widget.MaterialComponents.TextInputEditText.OutlinedBox">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:background">@android:color/transparent</item> <!-- 透明背景 -->
+        <item name="android:textColorHint">@color/dark_gray</item> <!-- 提示文字颜色 -->
+    </style>
+    
+    <!-- NavigationView菜单项样式 -->
+    <style name="CustomNavigationView" parent="Widget.Design.NavigationView">
+        <item name="itemTextAppearance">@style/NavigationMenuItemTextAppearance</item>
+        <item name="itemIconTint">@color/navigation_item_color</item>
+        <item name="itemTextColor">@color/navigation_item_color</item>
+    </style>
+    
+    <style name="NavigationMenuItemTextAppearance" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:fontFamily">@font/xialuwenkai</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/black</item>
+    </style>
+</resources>

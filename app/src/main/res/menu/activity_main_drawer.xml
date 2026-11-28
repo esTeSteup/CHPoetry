@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_home"
+            android:icon="@drawable/ic_menu_home"
+            android:title="@string/menu_home" />
+        <item
+            android:id="@+id/nav_library"
+            android:icon="@drawable/ic_menu_library"
+            android:title="@string/menu_library" />
+        <item
+            android:id="@+id/nav_poet_library"
+            android:icon="@drawable/ic_menu_poet"
+            android:title="@string/menu_poet_library" />
+        <item
+            android:id="@+id/nav_favorite"
+            android:icon="@drawable/ic_menu_collect"
+            android:title="@string/menu_favorite" />
+        <item
+            android:id="@+id/nav_categories"
+            android:title="@string/menu_categories_manage"
+            android:icon="@drawable/ic_menu_category"/>
+        <!-- 添加分隔线 -->
+        <item android:title="@string/menu_section_creative">
+            <menu>
+                <!-- 写诗功能入口 -->
+                <item
+                    android:id="@+id/nav_poem_add"
+                    android:icon="@drawable/ic_edit"
+                    android:title="@string/menu_poem_add" />
+                <item
+                    android:id="@+id/nav_traditional"
+                    android:icon="@drawable/ic_traditional_culture"
+                    android:title="@string/traditional_culture" />
+                <item
+                    android:id="@+id/nav_creative_text"
+                    android:icon="@drawable/ic_creative_text"
+                    android:title="@string/creative_text" />
+                <item
+                    android:id="@+id/nav_poem_quiz"
+                    android:icon="@drawable/ic_quiz"
+                    android:title="@string/menu_poem_quiz" />
+            </menu>
+        </item>
+    </group>
+</menu>

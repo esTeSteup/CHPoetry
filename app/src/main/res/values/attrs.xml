@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="SeekBarPreference">
+        <attr name="seekBarMinValue" format="integer" />
+        <attr name="seekBarMaxValue" format="integer" />
+        <attr name="seekBarCurrentValue" format="integer" />
+        <attr name="seekBarUnit" format="string" />
+    </declare-styleable>
+    
+    <declare-styleable name="EditTextPreference">
+        <attr name="editTextMinValue" format="integer" />
+        <attr name="editTextMaxValue" format="integer" />
+        <attr name="editTextCurrentValue" format="integer" />
+        <attr name="editTextUnit" format="string" />
+    </declare-styleable>
+</resources>

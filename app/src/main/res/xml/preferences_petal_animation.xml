@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:custom="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory
+        app:title="基础设置"
+        app:layout="@layout/preference_category_compact">
+        
+        <SwitchPreferenceCompat
+            app:key="petal_fall_enabled"
+            app:title="首页自定义花瓣飘落动画"
+            app:summary="开启首页花瓣飘落效果"
+            app:defaultValue="false"
+            app:layout="@layout/preference_item"/>
+
+        <SwitchPreferenceCompat
+            app:key="poem_detail_petal_enabled"
+            app:title="诗词详情页自定义花瓣飘落动画"
+            app:summary="开启诗词详情页花瓣飘落效果"
+            app:defaultValue="true"
+            app:layout="@layout/preference_item"/>
+            
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="动画方向"
+        app:layout="@layout/preference_category_compact">
+        
+        <ListPreference
+            app:key="petal_fall_direction"
+            app:title="飘落方向"
+            app:summary="选择花瓣飘落的方向"
+            app:entries="@array/petal_direction_entries"
+            app:entryValues="@array/petal_direction_values"
+            app:defaultValue="top_right_to_bottom_left"
+            app:layout="@layout/preference_item"/>
+            
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="视觉效果"
+        app:layout="@layout/preference_category_compact">
+        
+        <com.xiaoyaozhu.chpoetry.ui.options.SeekBarPreference
+            app:key="petal_size"
+            app:title="花瓣大小"
+            app:summary="调节花瓣的显示大小"
+            custom:seekBarMinValue="10"
+            custom:seekBarMaxValue="50"
+            custom:seekBarCurrentValue="20"
+            custom:seekBarUnit="px"
+            app:layout="@layout/preference_item"/>
+            
+        <Preference
+            app:key="petal_color"
+            app:title="花瓣颜色"
+            app:summary="选择花瓣的颜色"
+            app:layout="@layout/preference_item"/>
+            
+        <com.xiaoyaozhu.chpoetry.ui.options.SeekBarPreference
+            app:key="petal_alpha"
+            app:title="花瓣透明度"
+            app:summary="调节花瓣的透明程度"
+            custom:seekBarMinValue="50"
+            custom:seekBarMaxValue="255"
+            custom:seekBarCurrentValue="150"
+            app:layout="@layout/preference_item"/>
+            
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="运动参数"
+        app:layout="@layout/preference_category_compact">
+        
+        <com.xiaoyaozhu.chpoetry.ui.options.SeekBarPreference
+            app:key="petal_speed"
+            app:title="飘落速度"
+            app:summary="调节花瓣下落的速度"
+            custom:seekBarMinValue="1"
+            custom:seekBarMaxValue="10"
+            custom:seekBarCurrentValue="3"
+            custom:seekBarUnit="x"
+            app:layout="@layout/preference_item"/>
+            
+        <com.xiaoyaozhu.chpoetry.ui.options.SeekBarPreference
+            app:key="petal_count"
+            app:title="花瓣数量"
+            app:summary="调节同时显示的花瓣数量"
+            custom:seekBarMinValue="5"
+            custom:seekBarMaxValue="30"
+            custom:seekBarCurrentValue="15"
+            custom:seekBarUnit="个"
+            app:layout="@layout/preference_item"/>
+            
+        <com.xiaoyaozhu.chpoetry.ui.options.SeekBarPreference
+            app:key="petal_sway"
+            app:title="摇摆幅度"
+            app:summary="调节花瓣左右摇摆的程度"
+            custom:seekBarMinValue="0"
+            custom:seekBarMaxValue="10"
+            custom:seekBarCurrentValue="2"
+            custom:seekBarUnit="x"
+            app:layout="@layout/preference_item"/>
+            
+        <com.xiaoyaozhu.chpoetry.ui.options.SeekBarPreference
+            app:key="petal_rotation_speed"
+            app:title="旋转速度"
+            app:summary="调节花瓣旋转的速度"
+            custom:seekBarMinValue="0"
+            custom:seekBarMaxValue="10"
+            custom:seekBarCurrentValue="1"
+            custom:seekBarUnit="x"
+            app:layout="@layout/preference_item"/>
+            
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="高级设置"
+        app:layout="@layout/preference_category_compact">
+        
+        <ListPreference
+            app:key="petal_shape"
+            app:title="花瓣形状"
+            app:summary="选择花瓣的形状样式"
+            app:entries="@array/petal_shape_entries"
+            app:entryValues="@array/petal_shape_values"
+            app:defaultValue="heart"
+            app:layout="@layout/preference_item"/>
+            
+        <SwitchPreferenceCompat
+            app:key="use_custom_petal"
+            app:title="使用自定义花瓣"
+            app:summary="使用您自己绘制的花瓣图案"
+            app:defaultValue="false"
+            app:layout="@layout/preference_item"/>
+            
+        <Preference
+            app:key="custom_petal_draw"
+            app:title="绘制自定义花瓣"
+            app:summary="打开画板绘制您喜欢的花瓣形状"
+            app:layout="@layout/preference_item"/>
+            
+        <Preference
+            app:key="manage_custom_petal"
+            app:title="管理自定义花瓣"
+            app:summary="查看、选择或删除已创建的自定义花瓣"
+            app:layout="@layout/preference_item"/>
+            
+        <com.xiaoyaozhu.chpoetry.ui.options.EditTextPreference
+            app:key="animation_fps"
+            app:title="动画帧率"
+            app:summary="调节动画流畅度 (推荐30-60 FPS)"
+            custom:editTextMinValue="30"
+            custom:editTextMaxValue="60"
+            custom:editTextCurrentValue="45"
+            custom:editTextUnit="FPS"
+            app:layout="@layout/preference_item"/>
+            
+    </PreferenceCategory>
+</PreferenceScreen>

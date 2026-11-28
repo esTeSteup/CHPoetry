@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 诗词切换动画样式选项 -->
+    <string-array name="poem_animation_styles">
+        <item>淡入淡出</item>
+        <item>淡入淡出+缩放</item>
+        <item>滑动切换</item>
+        <item>翻转效果</item>
+        <item>旋转进入</item>
+    </string-array>
+    
+    <string-array name="poem_animation_style_values">
+        <item>fade</item>
+        <item>fade_scale</item>
+        <item>slide</item>
+        <item>flip</item>
+        <item>rotate</item>
+    </string-array>
+</resources>

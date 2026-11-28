@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory
+        app:title="按钮设置"
+        app:layout="@layout/preference_category_compact">
+        <SwitchPreferenceCompat
+            app:key="isShowRefreshFab"
+            app:title="显示刷新按钮"
+            app:summary="控制首页刷新按钮的可见性"
+            app:defaultValue="true"
+            app:layout="@layout/preference_item"/>
+
+        <SwitchPreferenceCompat
+            app:key="isShowAddToCategory"
+            app:title="显示标签按钮"
+            app:summary="控制诗词详情页标签按钮的可见性"
+            app:defaultValue="true"
+            app:layout="@layout/preference_item"/>
+
+        <SwitchPreferenceCompat
+            app:key="isShowAddToFavorite"
+            app:title="显示收藏按钮"
+            app:summary="控制首页和诗词详情页收藏按钮的可见性"
+            app:defaultValue="true"
+            app:layout="@layout/preference_item"/>
+
+        <SwitchPreferenceCompat
+            app:key="isShowReciteFab"
+            app:title="显示背诵按钮"
+            app:summary="控制诗词详情页背诵按钮的可见性"
+            app:defaultValue="true"
+            app:layout="@layout/preference_item"/>
+
+        <SwitchPreferenceCompat
+            app:key="isShowShareFab"
+            app:title="显示分享卡片按钮"
+            app:summary="控制诗词详情页分享卡片按钮的可见性"
+            app:defaultValue="true"
+            app:layout="@layout/preference_item"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="字体颜色设置"
+        app:layout="@layout/preference_category_compact">
+        <SwitchPreferenceCompat
+            app:key="home_poem_layout_optimized"
+            app:title="优化首页诗词布局"
+            app:summary="改善诗句换行均衡和标题分行显示效果，关闭则使用经典布局"
+            app:defaultValue="true"
+            app:layout="@layout/preference_item"/>
+
+        <Preference
+            app:key="home_text_color"
+            app:title="首页文字颜色"
+            app:summary="设置首页文字颜色"
+            app:layout="@layout/preference_item"/>
+
+        <Preference
+            app:key="home_solar_text_color"
+            app:title="首页节气文字颜色"
+            app:summary="设置首页节气文字颜色"
+            app:layout="@layout/preference_item"/>
+
+        <Preference
+            app:key="home_poem_text_color"
+            app:title="首页诗词文字颜色"
+            app:summary="设置首页诗词文字颜色"
+            app:layout="@layout/preference_item"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="侧边栏设置"
+        app:layout="@layout/preference_category_compact">
+        <SwitchPreferenceCompat
+            app:key="isCircleCrop"
+            app:title="设置侧边导航栏头像为圆形"
+            app:summary="切换侧边导航栏头像形状(圆形/方形)"
+            app:defaultValue="false"
+            app:layout="@layout/preference_item"/>
+
+        <Preference
+            app:key="nav_header_image"
+            app:title="设置侧边导航栏头像"
+            app:summary="更换侧边导航栏头像"
+            app:layout="@layout/preference_item"/>
+
+        <EditTextPreference
+            app:key="nav_header_title"
+            app:title="编辑侧边导航栏标题"
+            app:summary="自定义侧边导航栏主标题"
+            app:dialogTitle="请输入新标题"
+            app:positiveButtonText="@string/confirm"
+            app:negativeButtonText="@string/cancel"
+            app:defaultValue="@string/nav_header_title"
+            app:layout="@layout/preference_item"/>
+
+        <EditTextPreference
+            app:key="nav_header_subtitle"
+            app:title="编辑侧边导航栏副标题"
+            app:summary="自定义侧边导航栏副标题"
+            app:dialogTitle="请输入新副标题"
+            app:positiveButtonText="@string/confirm"
+            app:negativeButtonText="@string/cancel"
+            app:defaultValue="@string/nav_header_subtitle"
+            app:layout="@layout/preference_item"/>
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        app:title="背景设置"
+        app:layout="@layout/preference_category_compact">
+        <Preference
+            app:key="back_home"
+            app:title="设置首页背景"
+            app:summary="更换首页背景图"
+            app:layout="@layout/preference_item"/>
+
+        <Preference
+            app:key="back_poem_detail"
+            app:title="设置诗词详情页背景"
+            app:summary="更换诗词详情页背景图"
+            app:layout="@layout/preference_item"/>
+
+        <Preference
+            app:key="back_favorite"
+            app:title="设置我的收藏页背景"
+            app:summary="更换我的收藏页背景图"
+            app:layout="@layout/preference_item"/>
+
+        <Preference
+            app:key="back_library"
+            app:title="设置诗词搜索页背景"
+            app:summary="更换诗词搜索页背景图"
+            app:layout="@layout/preference_item"/>
+
+        <Preference
+            app:key="back_poet"
+            app:title="设置诗家搜索页背景"
+            app:summary="更换诗家搜索页背景图"
+            app:layout="@layout/preference_item"/>
+
+        <Preference
+            app:key="back_categories"
+            app:title="设置标签页背景"
+            app:summary="更换标签页背景图"
+            app:layout="@layout/preference_item"/>
+
+        <Preference
+            app:key="back_categories_detail"
+            app:title="设置标签详情页背景"
+            app:summary="更换标签详情页背景图"
+            app:layout="@layout/preference_item"/>
+
+        <Preference
+            app:key="toolbar_color"
+            app:title="顶部导航栏背景颜色"
+            app:summary="设置顶部导航栏和状态栏颜色"
+            app:layout="@layout/preference_item"/>
+    </PreferenceCategory>
+</PreferenceScreen>

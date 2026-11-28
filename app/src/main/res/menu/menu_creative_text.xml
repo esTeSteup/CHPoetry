@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/menu_font"
+        android:icon="@drawable/ic_format_font"
+        android:title="文字样式"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/menu_bg_image"
+        android:icon="@drawable/ic_image"
+        android:title="背景图片"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/menu_bg_color"
+        android:icon="@drawable/ic_format_bg_color"
+        android:title="背景颜色"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/menu_save"
+        android:icon="@drawable/ic_save"
+        android:title="保存"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/menu_storage"
+        android:icon="@drawable/ic_menu_library"
+        android:title="已保存列表"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/menu_templates"
+        android:icon="@drawable/ic_menu_library"
+        android:title="模板"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/menu_export_image"
+        android:icon="@drawable/ic_save"
+        android:title="导出为图片"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_export_text"
+        android:icon="@drawable/ic_save"
+        android:title="导出为文本"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/menu_share"
+        android:icon="@drawable/ic_menu_home"
+        android:title="分享"
+        app:showAsAction="never"/>
+</menu>

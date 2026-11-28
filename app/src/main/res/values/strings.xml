@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">诗词</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">by逍遥竹</string>
+    <string name="nav_header_subtitle">让开心的故事就这样开场</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">设置</string>
+    <string name="action_load_data">导入诗词数据</string>
+    <string name="action_load_poet_data">导入诗家数据</string>
+    <string name="action_bgm">背景音乐</string>
+    <string name="action_save_and_share">保存并分享</string>
+    <string name="button_shut_down">关闭</string>
+    <string name="edit">编辑</string>
+    <string name="delete">删除</string>
+    <string name="clear">清空</string>
+    <string name="default_placeholder">未完待续</string>
+
+    <string name="menu_home">首页</string>
+    <string name="menu_library">诗词库</string>
+    <string name="menu_poem_detail">诗歌详情</string>
+    <string name="menu_favorite">我的收藏</string>
+    <string name="menu_poet_library">诗家库</string>
+    <string name="menu_categories_manage">标签管理</string>
+
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+    <string name="reset_settings_title">重置设置</string>
+    <string name="reset_settings_message">确定要恢复所有默认设置吗？这将重置包括但不限于：
+→ 侧边栏设置
+→ 所有背景设置
+→ 按钮显示设置
+→ 实验性功能设置</string>
+
+    <string name="about_app">关于诗词App</string>
+    <string name="about_app_message">这是一个诗词搜索工具，问题反馈和建议都可以发邮件~</string>
+
+    <string name="apostrophe">…</string>
+
+    <string name="title_poem_editor">诗词编辑</string>
+    <string name="title_hint">诗题 (必填)</string>
+    <string name="author_hint">作者</string>
+    <string name="dynasty_hint">朝代</string>
+    <string name="content_hint">诗句 (每行一句)</string>
+    <string name="annotation_hint">注释</string>
+    <string name="translation_hint">译文</string>
+    <string name="comment_hint">评析</string>
+    <string name="intro_hint">简介</string>
+    <string name="format">格式化</string>
+    <string name="menu_section_creative">奇思妙想</string>
+    <string name="menu_poem_editor">诗词编辑</string>
+    <string name="menu_poem_add">写诗</string>
+
+    <string name="traditional_culture">竹简</string>
+    <string name="creative_text">青竹小轩</string>
+
+    <string name="font_dialog_title">文字样式</string>
+    <string name="font_serif">衬线体</string>
+    <string name="font_sans">无衬线体</string>
+    <string name="font_mono">等宽体</string>
+    <string name="font_size_label">字号大小</string>
+    <string name="menu_poem_quiz">诗词猜谜</string>
+
+    <string name="app_icon_desc">应用图标</string>
+    <string name="version_info">版本信息</string>
+    <string name="app_description_title">应用描述</string>
+    <string name="developer_info_title">开发者</string>
+    <string name="contact_info_title">邮箱</string>
+    
+    <!-- 花瓣动画设置相关 -->
+    <string name="hint_enter_number">请输入数字</string>
+    <string name="pref_summary_format">当前值: %1$d%2$s (范围: %3$d-%4$d)</string>
+    <!-- 自定义花瓣相关 -->
+    <string name="custom_petal_title">绘制自定义花瓣</string>
+    <string name="custom_petal_hint">在上面的画板中绘制您喜欢的花瓣形状</string>
+    <string name="brush_size">画笔大小:</string>
+    <string name="brush_size_format">%dpx</string>
+    <string name="clear_canvas">清除画布</string>
+    <string name="undo">撤销</string>
+    <string name="save">保存</string>
+    <string name="color_picker">颜色选择</string>
+    <string name="current_color">当前颜色</string>
+    <string name="back">返回</string>
+    
+    <!-- 花瓣形状选项扩展 -->
+    <string name="petal_shape_custom">自定义花瓣</string>
+    
+</resources>

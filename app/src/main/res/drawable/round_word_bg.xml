@@ -1,0 +1,8 @@
+<!-- res/drawable/round_dynasty_bg.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/dynasty_bg_color" /> <!-- 背景色 -->
+    <size
+        android:width="40dp"
+        android:height="40dp" />
+</shape>

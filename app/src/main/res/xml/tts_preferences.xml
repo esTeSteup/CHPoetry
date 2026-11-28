@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <SwitchPreferenceCompat
+        app:key="isShowReadFab"
+        app:title="显示朗读按钮"
+        app:summary="控制朗读按钮的可见性"
+        app:defaultValue="true"
+        app:layout="@layout/preference_item"/>
+
+    <ListPreference
+        app:key="tts_engine"
+        app:title="选择TTS引擎"
+        app:summary="选择语音合成引擎"
+        app:defaultValue=""
+        app:layout="@layout/preference_item"/>
+
+    <Preference
+        app:key="tts_speech_rate"
+        app:title="语速调节"
+        app:summary="调节朗读速度"
+        app:layout="@layout/preference_item"/>
+
+    <Preference
+        app:key="tts_pitch"
+        app:title="音调调节"
+        app:summary="调节声音音调"
+        app:layout="@layout/preference_item"/>
+
+</PreferenceScreen>
